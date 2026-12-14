@@ -1,7 +1,7 @@
 /**
  * client-side-exif-c2pa-scanner
  * Zero-dependency, read-only metadata scanner for JPEG, PNG and WebP images.
- * Maintained by TrustedTools.ai - https://github.com/trustedtools/client-side-exif-c2pa-scanner
+ * Maintained by TrustedTools.ai - https://github.com/trustedtools-ai/client-side-exif-c2pa-scanner
  *
  * Everything runs in the browser. Files are never uploaded anywhere.
  *
